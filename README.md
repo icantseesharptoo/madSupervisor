@@ -1,6 +1,6 @@
 # MadSupervisor
 
-A research quest for master's students in computer science, played inside a messenger. Prof. Augustin Krell, a demanding scientific supervisor, takes you from a research topic to a real journal submission. He checks your references, reads your screenshots, listens to your voice messages, disappears into meetings, and always wants one more iteration.
+A research quest for bachelor's, master's and PhD students in computer science, played inside a messenger. Prof. Augustin Krell, a demanding scientific supervisor, takes you from a research topic to a real conference or journal submission. He checks your references, reads your screenshots, listens to your voice messages, disappears into meetings, and always wants one more iteration.
 
 A perfect run is worth 100 points. Good luck.
 
